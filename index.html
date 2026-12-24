@@ -1,0 +1,1382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital World by Aman — Performance Marketing &amp; Growth Studio</title>
+  <meta name="description" content="Digital World by Aman turns attention into compounding revenue. Full-funnel paid media, SEO engines, CRO labs, performance creative, and attribution for ambitious brands." />
+  <meta name="theme-color" content="#070709" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Top scroll progress hairline -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scrollProgress"></div>
+  </div>
+
+  <!-- Subtle film grain texture overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Floating Glass Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="Digital World by Aman — Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="28" height="28" rx="7" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.35" />
+            <path d="M9 21V11H15C18.3137 11 21 13.2386 21 16C21 18.7614 18.3137 21 15 21H9Z" stroke="#D4FF3F" stroke-width="1.75" stroke-linejoin="round" />
+            <circle cx="22.5" cy="10.5" r="2.25" fill="#D4FF3F" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">DIGITAL WORLD</span>
+          <span class="brand-sub">by Aman</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary navigation">
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#roi-lab" class="nav-link">ROI Lab</a>
+        <a href="#playbook" class="nav-link">Playbook</a>
+        <a href="#blog" class="nav-link">Blog</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="availability-badge" aria-label="Availability: Q1 Open, 2 slots remaining">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Q1 Open &middot; 2 Slots</span>
+        </span>
+        <a href="#contact" class="btn btn--lime btn--sm header-cta">Book Growth Audit</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+          aria-label="Open navigation menu"
+        >
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="mobile-drawer__top">
+      <span class="brand-sub mono">NAVIGATION</span>
+      <button type="button" class="drawer-close" id="drawerClose" aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-drawer__nav" aria-label="Mobile links">
+      <a href="#work" class="mobile-nav-link"><span>01</span>Work</a>
+      <a href="#services" class="mobile-nav-link"><span>02</span>Services</a>
+      <a href="#roi-lab" class="mobile-nav-link"><span>03</span>ROI Lab</a>
+      <a href="#playbook" class="mobile-nav-link"><span>04</span>Playbook</a>
+      <a href="#blog" class="mobile-nav-link"><span>05</span>Blog</a>
+      <a href="#faq" class="mobile-nav-link"><span>06</span>FAQ</a>
+    </nav>
+    <div class="mobile-drawer__footer">
+      <div class="availability-badge availability-badge--block">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Q1 Open &middot; 2 Client Slots Left</span>
+      </div>
+      <a href="#contact" class="btn btn--lime btn--full">Book Growth Audit</a>
+      <a href="mailto:pixelcraftbyaman@outlook.com" class="mobile-drawer__email mono">pixelcraftbyaman@outlook.com</a>
+    </div>
+  </aside>
+
+  <main id="main">
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" id="top">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-layout">
+          <div class="hero-copy">
+            <div class="eyebrow reveal">
+              <span class="eyebrow-pill">GROWTH STUDIO</span>
+              <span class="mono eyebrow-meta">PAID MEDIA &middot; SEO &middot; CRO &middot; CREATIVE</span>
+            </div>
+
+            <h1 class="hero-title reveal">
+              We turn attention into <span class="text-lime">compounding</span> revenue.
+            </h1>
+
+            <p class="hero-sub reveal">
+              An editorial performance studio engineered for ambitious DTC, SaaS, and category-defining brands. No vanity impressions—only full-funnel acquisition, sharper creative, and revenue you can audit.
+            </p>
+
+            <div class="hero-actions reveal">
+              <a href="#contact" class="btn btn--lime btn--lg">
+                <span>Claim Free Growth Audit</span>
+                <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4.5 10h11M11 5.5L15.5 10 11 14.5" />
+                </svg>
+              </a>
+              <a href="#work" class="btn btn--ghost btn--lg">Explore Case Studies</a>
+            </div>
+
+            <div class="hero-trust reveal">
+              <span class="mono muted-label">DIRECT PARTNER:</span>
+              <span class="hero-trust__text">Senior-led strategy by Aman &mdash; zero junior handoffs.</span>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="showcase-frame">
+              <div class="showcase-chrome" aria-hidden="true">
+                <div class="chrome-dots">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="chrome-title mono">dw-telemetry://live-attribution</span>
+                <span class="chrome-status mono"><i class="status-dot"></i>SYNCED</span>
+              </div>
+              <div class="showcase-media">
+                <img
+                  src="assets/hero-growth.jpg"
+                  alt="Digital World by Aman growth command dashboard displaying dark-mode campaign attribution, rising ROAS curve, and creative performance analytics"
+                  class="showcase-img"
+                  loading="eager"
+                  decoding="async"
+                />
+                <div class="showcase-vignette" aria-hidden="true"></div>
+
+                <!-- Floating Live Telemetry Badges -->
+                <div class="float-badge float-badge--top" aria-hidden="true">
+                  <div class="float-badge__row">
+                    <span class="mono float-badge__label">BLENDED ROAS</span>
+                    <span class="float-badge__delta mono">+34.2%</span>
+                  </div>
+                  <div class="float-badge__value">4.8<span class="text-lime">&times;</span></div>
+                  <svg class="sparkline" viewBox="0 0 110 26" fill="none">
+                    <path d="M2 22L18 19L33 20L49 13L64 15L82 7L96 9L108 2" stroke="#D4FF3F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M2 22L18 19L33 20L49 13L64 15L82 7L96 9L108 2V26H2V22Z" fill="url(#sparkFill)" />
+                    <defs>
+                      <linearGradient id="sparkFill" x1="55" y1="2" x2="55" y2="26" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="#D4FF3F" stop-opacity="0.28" />
+                        <stop offset="1" stop-color="#D4FF3F" stop-opacity="0" />
+                      </linearGradient>
+                    </defs>
+                  </svg>
+                </div>
+
+                <div class="float-badge float-badge--bottom" aria-hidden="true">
+                  <span class="float-badge__icon">
+                    <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="#D4FF3F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4 10.5l3.5 3.5L16 5.5" />
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="float-badge__title">98.4% Attribution Match</div>
+                    <div class="mono float-badge__sub">Server-side CAPI &middot; GA4 &middot; CRM</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animated Stats Strip -->
+        <div class="stats-strip reveal" aria-label="Agency performance metrics">
+          <div class="stat-item">
+            <div class="stat-value">
+              <span class="stat-prefix">$</span><span class="counter" data-target="48" data-decimals="0">48</span><span class="stat-suffix text-lime">M+</span>
+            </div>
+            <div class="stat-label mono">Revenue Driven</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">
+              <span class="counter" data-target="4.8" data-decimals="1">4.8</span><span class="stat-suffix text-lime">&times;</span>
+            </div>
+            <div class="stat-label mono">Avg Blended ROAS</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">
+              <span class="counter" data-target="62" data-decimals="0">62</span><span class="stat-suffix text-lime">+</span>
+            </div>
+            <div class="stat-label mono">Brands Scaled</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">
+              <span class="counter" data-target="94" data-decimals="0">94</span><span class="stat-suffix text-lime">%</span>
+            </div>
+            <div class="stat-label mono">Client Retention</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== DUAL MARQUEE ==================== -->
+    <section class="marquee-section" aria-label="Core capabilities ticker">
+      <div class="marquee-row">
+        <div class="marquee-track">
+          <span class="marquee-item">Paid Social</span>
+          <span class="marquee-sep" aria-hidden="true">&#10022;</span>
+          <span class="marquee-item">Google Ads</span>
+          <span class="marquee-sep" aria-hidden="true">&#10022;</span>
+          <span class="marquee-item">SEO Engines</span>
+          <span class="marquee-sep" aria-hidden="true">&#10022;</span>
+          <span class="marquee-item">CRO Labs</span>
+          <span class="marquee-sep" aria-hidden="true">&#10022;</span>
+          <span class="marquee-item">Creator Growth</span>
+          <span class="marquee-sep" aria-hidden="true">&#10022;</span>
+          <span class="marquee-item">Full-Funnel Attribution</span>
+          <span class="marquee-sep" aria-hidden="true">&#10022;</span>
+          <!-- Duplicate for seamless loop -->
+          <span class="marquee-item" aria-hidden="true">Paid Social</span>
+          <span class="marquee-sep" aria-hidden="true">&#10022;</span>
+          <span class="marquee-item" aria-hidden="true">Google Ads</span>
+          <span class="marquee-sep" aria-hidden="true">&#10022;</span>
+          <span class="marquee-item" aria-hidden="true">SEO Engines</span>
+          <span class="marquee-sep" aria-hidden="true">&#10022;</span>
+          <span class="marquee-item" aria-hidden="true">CRO Labs</span>
+          <span class="marquee-sep" aria-hidden="true">&#10022;</span>
+          <span class="marquee-item" aria-hidden="true">Creator Growth</span>
+          <span class="marquee-sep" aria-hidden="true">&#10022;</span>
+          <span class="marquee-item" aria-hidden="true">Full-Funnel Attribution</span>
+          <span class="marquee-sep" aria-hidden="true">&#10022;</span>
+        </div>
+      </div>
+
+      <div class="marquee-row marquee-row--reverse" aria-hidden="true">
+        <div class="marquee-track marquee-track--slow">
+          <span class="marquee-item marquee-item--outline">Meta Performance</span>
+          <span class="marquee-dot"></span>
+          <span class="marquee-item marquee-item--outline">LinkedIn Demand Gen</span>
+          <span class="marquee-dot"></span>
+          <span class="marquee-item marquee-item--outline">Landing Page Systems</span>
+          <span class="marquee-dot"></span>
+          <span class="marquee-item marquee-item--outline">UGC &amp; Motion Ads</span>
+          <span class="marquee-dot"></span>
+          <span class="marquee-item marquee-item--outline">Server-Side Tracking</span>
+          <span class="marquee-dot"></span>
+          <span class="marquee-item marquee-item--outline">Lifecycle Retention</span>
+          <span class="marquee-dot"></span>
+          <!-- Duplicate -->
+          <span class="marquee-item marquee-item--outline">Meta Performance</span>
+          <span class="marquee-dot"></span>
+          <span class="marquee-item marquee-item--outline">LinkedIn Demand Gen</span>
+          <span class="marquee-dot"></span>
+          <span class="marquee-item marquee-item--outline">Landing Page Systems</span>
+          <span class="marquee-dot"></span>
+          <span class="marquee-item marquee-item--outline">UGC &amp; Motion Ads</span>
+          <span class="marquee-dot"></span>
+          <span class="marquee-item marquee-item--outline">Server-Side Tracking</span>
+          <span class="marquee-dot"></span>
+          <span class="marquee-item marquee-item--outline">Lifecycle Retention</span>
+          <span class="marquee-dot"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SERVICES BENTO ==================== -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-kicker mono">
+            <span class="kicker-idx">01</span>
+            <span>CAPABILITIES</span>
+          </div>
+          <div class="section-head__grid">
+            <h2 class="section-title">Six engines. One revenue system.</h2>
+            <p class="section-desc">
+              Siloed agencies burn margin blaming each other. We architect media buying, organic demand, conversion UX, and creative under a single P&amp;L lens.
+            </p>
+          </div>
+        </div>
+
+        <div class="bento-grid" id="servicesGrid">
+          <!-- 01 -->
+          <article class="bento-card bento-card--span-7 spotlight-card reveal">
+            <div class="bento-card__top">
+              <span class="bento-index mono">01</span>
+              <span class="bento-chip mono">CORE ENGINE</span>
+            </div>
+            <h3 class="bento-title">Paid Media &amp; Performance</h3>
+            <p class="bento-desc">
+              High-velocity campaign architecture across Meta, Google Search, YouTube, and LinkedIn built around contribution margin and payback windows—not platform-reported fluff.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Meta Advantage+</span>
+              <span class="tag">Google PMax &amp; Search</span>
+              <span class="tag">LinkedIn ABM</span>
+              <span class="tag">MER &amp; CAC Controls</span>
+            </div>
+          </article>
+
+          <!-- 02 -->
+          <article class="bento-card bento-card--span-5 spotlight-card reveal">
+            <div class="bento-card__top">
+              <span class="bento-index mono">02</span>
+              <span class="bento-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 17l6-6 4 4 8-8" /><path d="M14 7h7v7" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="bento-title">SEO &amp; Organic Demand</h3>
+            <p class="bento-desc">
+              Technical health, high-intent commercial clusters, and authority assets that compound non-paid pipeline month over month.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Technical Audits</span>
+              <span class="tag">Programmatic Pages</span>
+              <span class="tag">Digital PR</span>
+            </div>
+          </article>
+
+          <!-- 03 -->
+          <article class="bento-card bento-card--span-5 spotlight-card reveal">
+            <div class="bento-card__top">
+              <span class="bento-index mono">03</span>
+              <span class="bento-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="3" /><path d="M9 12l2 2 4-4" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="bento-title">Conversion Rate Optimization</h3>
+            <p class="bento-desc">
+              Funnel diagnostics, persuasive landing pages, and disciplined A/B experiments that turn existing traffic into more revenue per click.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Landing Systems</span>
+              <span class="tag">A/B Testing</span>
+              <span class="tag">Checkout UX</span>
+            </div>
+          </article>
+
+          <!-- 04 -->
+          <article class="bento-card bento-card--span-7 spotlight-card reveal">
+            <div class="bento-card__top">
+              <span class="bento-index mono">04</span>
+              <span class="bento-chip mono">BRAND &amp; DEMAND</span>
+            </div>
+            <h3 class="bento-title">Social &amp; Creator Growth</h3>
+            <p class="bento-desc">
+              Short-form organic engines, creator seeding, and whitelisted founder content designed to lower cold CPMs and prime buyers before they ever click an ad.
+            </p>
+            <div class="tag-row">
+              <span class="tag">UGC Pipelines</span>
+              <span class="tag">Creator Whitelisting</span>
+              <span class="tag">Reels &amp; Shorts Strategy</span>
+              <span class="tag">Community Flywheels</span>
+            </div>
+          </article>
+
+          <!-- 05 -->
+          <article class="bento-card bento-card--span-6 spotlight-card reveal">
+            <div class="bento-card__top">
+              <span class="bento-index mono">05</span>
+              <span class="bento-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="bento-title">Performance Creative Studio</h3>
+            <p class="bento-desc">
+              Hook-rate engineered motion ads, editorial statics, and rapid weekly testing iterations so creative fatigue never throttles your scale.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Ad Scripting</span>
+              <span class="tag">Motion &amp; Statics</span>
+              <span class="tag">Creative Sprints</span>
+            </div>
+          </article>
+
+          <!-- 06 -->
+          <article class="bento-card bento-card--span-6 spotlight-card reveal">
+            <div class="bento-card__top">
+              <span class="bento-index mono">06</span>
+              <span class="bento-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 20V10M12 20V4M6 20v-6" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="bento-title">Analytics &amp; Attribution</h3>
+            <p class="bento-desc">
+              Clean server-side tracking, CRM revenue sync, and executive Looker/Sheet dashboards so every rupee or dollar spent maps straight to realized cash.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Server-Side CAPI</span>
+              <span class="tag">GA4 &amp; GTM</span>
+              <span class="tag">Incrementality Models</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE ROI LAB ==================== -->
+    <section class="section section--tinted" id="roi-lab">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-kicker mono">
+            <span class="kicker-idx">02</span>
+            <span>ROI LAB</span>
+          </div>
+          <div class="section-head__grid">
+            <h2 class="section-title">Model your compounding upside.</h2>
+            <p class="section-desc">
+              Stress-test how paid efficiency, channel mix, and conversion rate optimization reshape monthly revenue and 12-month growth velocity.
+            </p>
+          </div>
+        </div>
+
+        <div class="roi-shell spotlight-card reveal">
+          <!-- Controls -->
+          <div class="roi-controls">
+            <div class="control-group">
+              <div class="control-header">
+                <label for="spendSlider" class="control-label">Monthly Ad Spend</label>
+                <output for="spendSlider" id="spendDisplay" class="control-output mono">$50,000</output>
+              </div>
+              <input
+                type="range"
+                id="spendSlider"
+                class="range-slider"
+                min="5000"
+                max="250000"
+                step="5000"
+                value="50000"
+              />
+              <div class="range-scale mono" aria-hidden="true">
+                <span>$5k</span>
+                <span>$75k</span>
+                <span>$150k</span>
+                <span>$250k</span>
+              </div>
+              <div class="preset-row" aria-label="Quick ad spend presets">
+                <button type="button" class="preset-btn" data-spend="15000">$15k</button>
+                <button type="button" class="preset-btn is-active" data-spend="50000">$50k</button>
+                <button type="button" class="preset-btn" data-spend="100000">$100k</button>
+                <button type="button" class="preset-btn" data-spend="200000">$200k</button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <span class="control-label" id="channelMixLabel">Target Channel Mix</span>
+              <div class="segment-group" role="radiogroup" aria-labelledby="channelMixLabel">
+                <button type="button" class="segment-btn is-active" role="radio" aria-checked="true" data-channel="full-funnel">
+                  <span class="segment-btn__title">Full-Funnel Mix</span>
+                  <span class="segment-btn__meta mono">Balanced scale &middot; 4.6&times; base</span>
+                </button>
+                <button type="button" class="segment-btn" role="radio" aria-checked="false" data-channel="dtc">
+                  <span class="segment-btn__title">DTC Meta + Google</span>
+                  <span class="segment-btn__meta mono">High velocity &middot; 4.9&times; base</span>
+                </button>
+                <button type="button" class="segment-btn" role="radio" aria-checked="false" data-channel="b2b">
+                  <span class="segment-btn__title">B2B LinkedIn + Search</span>
+                  <span class="segment-btn__meta mono">SQL pipeline &middot; 3.8&times; base</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <div class="toggle-card">
+                <div class="toggle-card__copy">
+                  <span class="control-label">Conversion Uplift Sprint</span>
+                  <span class="toggle-card__desc">Add dedicated landing pages, A/B testing &amp; weekly creative iterations (+28% modeled CVR lift).</span>
+                </div>
+                <button
+                  type="button"
+                  id="upliftToggle"
+                  class="switch-btn is-on"
+                  role="switch"
+                  aria-checked="true"
+                  aria-label="Toggle Conversion Uplift Sprint"
+                >
+                  <span class="switch-thumb"></span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Outputs -->
+          <div class="roi-results" aria-live="polite">
+            <div class="roi-primary">
+              <div class="roi-kicker mono">EST. MONTHLY REVENUE</div>
+              <div class="roi-big-num" id="roiMonthlyRev">$294,400</div>
+              <div class="roi-subline" id="roiDeltaLine">+$119,400 vs. typical 3.5&times; unmanaged baseline</div>
+            </div>
+
+            <div class="roi-metrics-grid">
+              <div class="roi-mini">
+                <span class="mono roi-mini__label">BLENDED ROAS</span>
+                <span class="roi-mini__value text-lime" id="roiRoas">5.9&times;</span>
+              </div>
+              <div class="roi-mini">
+                <span class="mono roi-mini__label">PIPELINE LIFT</span>
+                <span class="roi-mini__value" id="roiLift">+68%</span>
+              </div>
+              <div class="roi-mini roi-mini--wide">
+                <span class="mono roi-mini__label">PROJECTED 12-MONTH IMPACT</span>
+                <span class="roi-mini__value" id="roiAnnual">$3.53M</span>
+              </div>
+            </div>
+
+            <div class="roi-bars" aria-hidden="true">
+              <div class="bar-row">
+                <div class="bar-row__meta mono">
+                  <span>Unmanaged Baseline</span>
+                  <span id="roiBaseLabel">$175,000/mo</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill bar-fill--muted" id="roiBaseBar" style="width: 59%;"></div>
+                </div>
+              </div>
+              <div class="bar-row">
+                <div class="bar-row__meta mono">
+                  <span class="text-lime">Digital World System</span>
+                  <span class="text-lime" id="roiTargetLabel">$294,400/mo</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill bar-fill--lime" id="roiTargetBar" style="width: 100%;"></div>
+                </div>
+              </div>
+            </div>
+
+            <p class="roi-disclaimer mono">
+              * Projections are illustrative benchmarks based on historical portfolio averages and vary by margin, AOV, offer-market fit, and sales cycle. Not a guaranteed outcome.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CASE STUDIES ==================== -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head section-head--row reveal">
+          <div>
+            <div class="section-kicker mono">
+              <span class="kicker-idx">03</span>
+              <span>SELECTED WORK</span>
+            </div>
+            <h2 class="section-title">Proof over promises.</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter case studies by category">
+            <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-pill" data-filter="dtc" aria-pressed="false">DTC &amp; E-Com</button>
+            <button type="button" class="filter-pill" data-filter="b2b" aria-pressed="false">B2B SaaS</button>
+            <button type="button" class="filter-pill" data-filter="performance" aria-pressed="false">Performance</button>
+            <button type="button" class="filter-pill" data-filter="creative" aria-pressed="false">Creative</button>
+          </div>
+        </div>
+
+        <div class="cases-grid" id="casesGrid">
+          <!-- Case 1: Aura Botanics -->
+          <article
+            class="case-card reveal"
+            data-case-id="aura"
+            data-categories="dtc creative"
+            tabindex="0"
+            role="button"
+            aria-label="Open case study: Aura Botanics — +284% Revenue, 5.4x ROAS"
+          >
+            <div class="case-media">
+              <img
+                src="assets/case-aura.jpg"
+                alt="Aura Botanics luxury botanical skincare campaign creative and performance visual"
+                class="case-img"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="case-media__overlay" aria-hidden="true"></div>
+              <span class="case-open-chip mono">Read Case &#8599;</span>
+            </div>
+            <div class="case-body">
+              <div class="case-meta mono">
+                <span>DTC &amp; E-Com</span>
+                <span>&middot;</span>
+                <span>Creative</span>
+              </div>
+              <h3 class="case-title">Aura Botanics</h3>
+              <p class="case-summary">
+                Rebuilt cold acquisition with creator-led motion hooks, quiz funnel personalization, and Meta/Google consolidation.
+              </p>
+              <div class="case-metrics">
+                <div class="case-metric">
+                  <span class="case-metric__val text-lime">+284%</span>
+                  <span class="case-metric__lbl mono">Revenue</span>
+                </div>
+                <div class="case-metric">
+                  <span class="case-metric__val">5.4&times;</span>
+                  <span class="case-metric__lbl mono">ROAS</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Case 2: Nexus Cloud -->
+          <article
+            class="case-card reveal"
+            data-case-id="nexus"
+            data-categories="b2b performance"
+            tabindex="0"
+            role="button"
+            aria-label="Open case study: Nexus Cloud — 3.6x Qualified Pipeline, -41% CAC"
+          >
+            <div class="case-media">
+              <img
+                src="assets/case-nexus.jpg"
+                alt="Nexus Cloud B2B SaaS demand generation and enterprise analytics interface"
+                class="case-img"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="case-media__overlay" aria-hidden="true"></div>
+              <span class="case-open-chip mono">Read Case &#8599;</span>
+            </div>
+            <div class="case-body">
+              <div class="case-meta mono">
+                <span>B2B SaaS</span>
+                <span>&middot;</span>
+                <span>Performance</span>
+              </div>
+              <h3 class="case-title">Nexus Cloud</h3>
+              <p class="case-summary">
+                Switched from gated ebook leads to high-intent LinkedIn ABM, CRM-synced Google Search, and interactive demo pages.
+              </p>
+              <div class="case-metrics">
+                <div class="case-metric">
+                  <span class="case-metric__val text-lime">3.6&times;</span>
+                  <span class="case-metric__lbl mono">Qualified Pipeline</span>
+                </div>
+                <div class="case-metric">
+                  <span class="case-metric__val">&minus;41%</span>
+                  <span class="case-metric__lbl mono">CAC</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Case 3: Kinetics Mobility -->
+          <article
+            class="case-card reveal"
+            data-case-id="kinetics"
+            data-categories="performance creative"
+            tabindex="0"
+            role="button"
+            aria-label="Open case study: Kinetics Mobility — 18.4K Leads in 60 Days, 4.9x Launch ROAS"
+          >
+            <div class="case-media">
+              <img
+                src="assets/case-kinetics.jpg"
+                alt="Kinetics Mobility electric commuter product launch visual and motion campaign frame"
+                class="case-img"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="case-media__overlay" aria-hidden="true"></div>
+              <span class="case-open-chip mono">Read Case &#8599;</span>
+            </div>
+            <div class="case-body">
+              <div class="case-meta mono">
+                <span>Performance</span>
+                <span>&middot;</span>
+                <span>Creative</span>
+              </div>
+              <h3 class="case-title">Kinetics Mobility</h3>
+              <p class="case-summary">
+                Orchestrated a two-phase waitlist and pre-order launch across YouTube, Meta Reels, and city-targeted search.
+              </p>
+              <div class="case-metrics">
+                <div class="case-metric">
+                  <span class="case-metric__val text-lime">18.4K</span>
+                  <span class="case-metric__lbl mono">Leads in 60 Days</span>
+                </div>
+                <div class="case-metric">
+                  <span class="case-metric__val">4.9&times;</span>
+                  <span class="case-metric__lbl mono">Launch ROAS</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 90-DAY PLAYBOOK ==================== -->
+    <section class="section section--tinted" id="playbook">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-kicker mono">
+            <span class="kicker-idx">04</span>
+            <span>90-DAY PLAYBOOK</span>
+          </div>
+          <div class="section-head__grid">
+            <h2 class="section-title">How we scale without chaos.</h2>
+            <p class="section-desc">
+              A repeatable sprint cadence built to uncover wasted spend fast, ship high-converting assets weekly, and lock in durable profit.
+            </p>
+          </div>
+        </div>
+
+        <div class="playbook-timeline" id="playbookTimeline">
+          <div class="playbook-rail" aria-hidden="true">
+            <div class="playbook-rail__fill" id="playbookProgress"></div>
+          </div>
+
+          <article class="playbook-step reveal">
+            <div class="playbook-node" aria-hidden="true"></div>
+            <div class="playbook-card">
+              <div class="playbook-meta mono">
+                <span class="text-lime">PHASE 01</span>
+                <span>DAYS 01&ndash;15</span>
+              </div>
+              <h3 class="playbook-title">Telemetry &amp; Audit</h3>
+              <p class="playbook-desc">
+                Full pixel, CAPI, GA4, and CRM audit. We isolate wasted ad spend, map unit economics, benchmark creative fatigue, and build your single-source growth scorecard.
+              </p>
+              <div class="tag-row">
+                <span class="tag">Server-Side Tracking</span>
+                <span class="tag">Margin &amp; MER Model</span>
+                <span class="tag">Funnel Tear-Down</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="playbook-step reveal">
+            <div class="playbook-node" aria-hidden="true"></div>
+            <div class="playbook-card">
+              <div class="playbook-meta mono">
+                <span class="text-lime">PHASE 02</span>
+                <span>DAYS 16&ndash;40</span>
+              </div>
+              <h3 class="playbook-title">Creative &amp; Offer Sprints</h3>
+              <p class="playbook-desc">
+                Launch modular angle matrices—founder story, problem-agitate, social proof, and comparison hooks—paired with refreshed landing pages tuned for message match.
+              </p>
+              <div class="tag-row">
+                <span class="tag">12&ndash;20 Ad Variations</span>
+                <span class="tag">Offer Architecture</span>
+                <span class="tag">LP Wireframes</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="playbook-step reveal">
+            <div class="playbook-node" aria-hidden="true"></div>
+            <div class="playbook-card">
+              <div class="playbook-meta mono">
+                <span class="text-lime">PHASE 03</span>
+                <span>DAYS 41&ndash;70</span>
+              </div>
+              <h3 class="playbook-title">Paid Scale &amp; CRO</h3>
+              <p class="playbook-desc">
+                Promote winning creative concepts into high-budget consolidation campaigns while running disciplined A/B tests across hero messaging, social proof, and checkout flow.
+              </p>
+              <div class="tag-row">
+                <span class="tag">Controlled Scaling</span>
+                <span class="tag">Bid Cap Guardrails</span>
+                <span class="tag">CVR Experiments</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="playbook-step reveal">
+            <div class="playbook-node" aria-hidden="true"></div>
+            <div class="playbook-card">
+              <div class="playbook-meta mono">
+                <span class="text-lime">PHASE 04</span>
+                <span>DAYS 71&ndash;90</span>
+              </div>
+              <h3 class="playbook-title">Retention Compounding</h3>
+              <p class="playbook-desc">
+                Lock in LTV through lifecycle email/SMS flows, remarketing sequences, SEO content velocity, and quarterly expansion playbooks that lower blended CAC permanently.
+              </p>
+              <div class="tag-row">
+                <span class="tag">Email / SMS Automation</span>
+                <span class="tag">SEO Clusters</span>
+                <span class="tag">Q+1 Scale Roadmap</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS + FAQ ==================== -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-head section-head--row reveal">
+          <div>
+            <div class="section-kicker mono">
+              <span class="kicker-idx">05</span>
+              <span>CLIENT VOICES</span>
+            </div>
+            <h2 class="section-title">What founders say after 90 days.</h2>
+          </div>
+
+          <div class="carousel-controls" aria-label="Testimonial controls">
+            <button type="button" class="icon-btn" id="testPrev" aria-label="Previous testimonial">
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12.5 5l-5 5 5 5" />
+              </svg>
+            </button>
+            <button type="button" class="icon-btn" id="testNext" aria-label="Next testimonial">
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7.5 5l5 5-5 5" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="testimonial-stage reveal" id="testimonialCarousel" tabindex="0" aria-roledescription="carousel" aria-label="Client testimonials">
+          <div class="testimonial-track" id="testimonialTrack">
+            <blockquote class="testimonial-slide is-active">
+              <div class="testimonial-metric mono text-lime">+284% YoY REVENUE &middot; 5.4&times; ROAS</div>
+              <p class="testimonial-quote">
+                &ldquo;We burned six months with a retainer agency sending pretty PDFs. Within three weeks Aman rebuilt our attribution, killed 40% wasted spend, and doubled our profitable daily budget.&rdquo;
+              </p>
+              <footer class="testimonial-author">
+                <span class="author-avatar" aria-hidden="true">MR</span>
+                <div>
+                  <div class="author-name">Meera Rao</div>
+                  <div class="author-role mono">Co-Founder, Aura Botanics</div>
+                </div>
+              </footer>
+            </blockquote>
+
+            <blockquote class="testimonial-slide">
+              <div class="testimonial-metric mono text-lime">3.6&times; SQL PIPELINE &middot; &minus;41% CAC</div>
+              <p class="testimonial-quote">
+                &ldquo;Digital World operates like an internal VP of Growth. Linking our CRM stages directly to LinkedIn and Search campaigns transformed paid acquisition into our most predictable enterprise channel.&rdquo;
+              </p>
+              <footer class="testimonial-author">
+                <span class="author-avatar" aria-hidden="true">DK</span>
+                <div>
+                  <div class="author-name">Daniel Kim</div>
+                  <div class="author-role mono">VP Marketing, Nexus Cloud</div>
+                </div>
+              </footer>
+            </blockquote>
+
+            <blockquote class="testimonial-slide">
+              <div class="testimonial-metric mono text-lime">18.4K LAUNCH LEADS &middot; 4.9&times; ROAS</div>
+              <p class="testimonial-quote">
+                &ldquo;Their creative sprints alone paid for the engagement. Every Monday we had fresh, data-backed hooks ready to test—our pre-order target sold out nineteen days ahead of schedule.&rdquo;
+              </p>
+              <footer class="testimonial-author">
+                <span class="author-avatar" aria-hidden="true">RS</span>
+                <div>
+                  <div class="author-name">Rohan Sharma</div>
+                  <div class="author-role mono">Head of Growth, Kinetics Mobility</div>
+                </div>
+              </footer>
+            </blockquote>
+
+            <blockquote class="testimonial-slide">
+              <div class="testimonial-metric mono text-lime">+46% CVR LIFT &middot; 94% RETENTION</div>
+              <p class="testimonial-quote">
+                &ldquo;No fluff, zero jargon, brutal honesty with numbers. Having strategy, landing page CRO, and media buying in the exact same room saved us months of costly misalignment.&rdquo;
+              </p>
+              <footer class="testimonial-author">
+                <span class="author-avatar" aria-hidden="true">EP</span>
+                <div>
+                  <div class="author-name">Elena Petrova</div>
+                  <div class="author-role mono">Founder, Atelier Nord</div>
+                </div>
+              </footer>
+            </blockquote>
+          </div>
+
+          <div class="carousel-dots" id="testimonialDots" role="tablist" aria-label="Choose testimonial"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDITORIAL BLOG ==================== -->
+    <section class="section section--tinted" id="blog">
+      <div class="container">
+        <div class="section-head section-head--row reveal">
+          <div>
+            <div class="section-kicker mono">
+              <span class="kicker-idx">06</span>
+              <span>JOURNAL &amp; PLAYBOOKS</span>
+            </div>
+            <h2 class="section-title">Sharp briefs on <span class="title-accent">modern growth.</span></h2>
+            <p class="section-desc section-desc--spaced">
+              No 3,000-word SEO filler. Field-tested frameworks on paid media creative, AI search visibility, and high-converting landing pages—each under 800 words.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter blog articles by category">
+            <button type="button" class="blog-filter-pill is-active" data-blog-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="blog-filter-pill" data-blog-filter="paid-media" aria-pressed="false">Paid Media</button>
+            <button type="button" class="blog-filter-pill" data-blog-filter="seo-geo" aria-pressed="false">SEO &amp; GEO</button>
+            <button type="button" class="blog-filter-pill" data-blog-filter="cro-growth" aria-pressed="false">CRO &amp; Growth</button>
+          </div>
+        </div>
+
+        <div class="blog-grid" id="blogGrid">
+          <!-- Post 1 -->
+          <a
+            href="blog/creative-targeting-2026.html"
+            class="blog-card spotlight-card reveal"
+            data-blog-category="paid-media"
+            aria-label="Read article: Creative Is the New Targeting: Scaling Paid Media in 2026"
+          >
+            <div class="blog-media">
+              <img
+                src="assets/blog-1.jpg"
+                alt="Editorial dark-mode paid media creative testing studio showing ad hook variations and velocity metrics"
+                class="blog-img"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="blog-media__overlay" aria-hidden="true"></div>
+              <span class="blog-cat-pill mono">Paid Media</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-meta mono">
+                <span>Aman</span>
+                <span>&middot;</span>
+                <span>4 min read</span>
+                <span>&middot;</span>
+                <span class="blog-word-badge">591 words</span>
+              </div>
+              <h3 class="blog-title">Creative Is the New Targeting: Scaling Paid Media in 2026</h3>
+              <p class="blog-excerpt">
+                Meta and PMax killed manual audience hacks. Here is the 3-layer creative velocity matrix we use to scale winning campaigns past fatigue.
+              </p>
+              <div class="blog-footer-row">
+                <span class="mono blog-date">Dec 2026</span>
+                <span class="blog-read-cta">Read Article <span class="blog-arrow" aria-hidden="true">&rarr;</span></span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Post 2 -->
+          <a
+            href="blog/seo-vs-geo-ai-search.html"
+            class="blog-card spotlight-card reveal"
+            data-blog-category="seo-geo"
+            aria-label="Read article: SEO vs. GEO: How to Rank in Google and AI Answer Engines"
+          >
+            <div class="blog-media">
+              <img
+                src="assets/blog-2.jpg"
+                alt="Minimalist visualization of Generative Engine Optimization showing AI answer engine citations and search nodes"
+                class="blog-img"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="blog-media__overlay" aria-hidden="true"></div>
+              <span class="blog-cat-pill mono">SEO &amp; GEO</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-meta mono">
+                <span>Aman</span>
+                <span>&middot;</span>
+                <span>4 min read</span>
+                <span>&middot;</span>
+                <span class="blog-word-badge">583 words</span>
+              </div>
+              <h3 class="blog-title">SEO vs. GEO: How to Rank in Google and AI Answer Engines</h3>
+              <p class="blog-excerpt">
+                Zero-click results and AI citations are rewriting organic demand. Learn how entity clarity, stats, and EEAT earn visibility inside LLMs.
+              </p>
+              <div class="blog-footer-row">
+                <span class="mono blog-date">Dec 2026</span>
+                <span class="blog-read-cta">Read Article <span class="blog-arrow" aria-hidden="true">&rarr;</span></span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Post 3 -->
+          <a
+            href="blog/five-second-landing-page-audit.html"
+            class="blog-card spotlight-card reveal"
+            data-blog-category="cro-growth"
+            aria-label="Read article: The 5-Second Landing Page Audit: Turn Cold Clicks Into Buyers"
+          >
+            <div class="blog-media">
+              <img
+                src="assets/blog-3.jpg"
+                alt="High-contrast CRO landing page wireframe analysis highlighting above-the-fold conversion signals"
+                class="blog-img"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="blog-media__overlay" aria-hidden="true"></div>
+              <span class="blog-cat-pill mono">CRO &amp; Growth</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-meta mono">
+                <span>Aman</span>
+                <span>&middot;</span>
+                <span>4 min read</span>
+                <span>&middot;</span>
+                <span class="blog-word-badge">582 words</span>
+              </div>
+              <h3 class="blog-title">The 5-Second Landing Page Audit: Turn Cold Clicks Into Buyers</h3>
+              <p class="blog-excerpt">
+                Cold clicks decide in five seconds whether to buy or bounce. Use this 5-part hero formula and 3 rapid A/B tests to lift CVR immediately.
+              </p>
+              <div class="blog-footer-row">
+                <span class="mono blog-date">Dec 2026</span>
+                <span class="blog-read-cta">Read Article <span class="blog-arrow" aria-hidden="true">&rarr;</span></span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="faq-layout">
+          <div class="faq-intro reveal">
+            <div class="section-kicker mono">
+              <span class="kicker-idx">07</span>
+              <span>FAQ</span>
+            </div>
+            <h2 class="section-title">Straight answers before we talk.</h2>
+            <p class="section-desc">
+              No locked 12-month traps or vague retainers. Here is how engagements actually run.
+            </p>
+            <a href="#contact" class="faq-link">Still have a specific question? Email Aman &#8599;</a>
+          </div>
+
+          <div class="faq-list reveal" id="faqList">
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faqPanel1" id="faqBtn1">
+                <span>What minimum monthly ad spend makes sense to work together?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel is-open" id="faqPanel1" role="region" aria-labelledby="faqBtn1">
+                <div class="faq-panel__inner">
+                  <p>Our full-funnel growth sprints deliver the fastest payback for brands investing at least $10k–$15k/month in paid media (or ready to deploy that post-audit). Earlier-stage teams can still book a one-time Growth Audit to tighten tracking, positioning, and landing pages first.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faqPanel2" id="faqBtn2">
+                <span>Who actually manages my campaigns day-to-day?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel" id="faqPanel2" role="region" aria-labelledby="faqBtn2">
+                <div class="faq-panel__inner">
+                  <p>Directly led by Aman alongside a tight bench of senior specialists in creative direction, CRO engineering, and analytics. We cap active retainers so you never get handed off to an inexperienced account coordinator.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faqPanel3" id="faqBtn3">
+                <span>How quickly will we see measurable results?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel" id="faqPanel3" role="region" aria-labelledby="faqBtn3">
+                <div class="faq-panel__inner">
+                  <p>Tracking clean-up and wasted-spend cuts happen in Days 1–15. Paid creative testing typically produces winning acquisition angles inside 30–40 days, while SEO and CRO compounding noticeably lift blended efficiency across Days 45–90.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faqPanel4" id="faqBtn4">
+                <span>Do you handle ad creative and landing pages, or only media buying?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel" id="faqPanel4" role="region" aria-labelledby="faqBtn4">
+                <div class="faq-panel__inner">
+                  <p>Both. Today, creative and landing page relevance do most of the targeting work. We script, design, and test motion/static ads alongside high-converting landing pages so media spend always lands on strong conversion surfaces.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faqPanel5" id="faqBtn5">
+                <span>How are fees structured and are we locked into long contracts?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel" id="faqPanel5" role="region" aria-labelledby="faqBtn5">
+                <div class="faq-panel__inner">
+                  <p>Engagements start with an initial 90-day sprint to properly execute all four playbook phases, then roll month-to-month with transparent flat-fee or hybrid performance pricing agreed upfront. You retain 100% ownership of all ad accounts, data, and creative assets.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT / GROWTH AUDIT ==================== -->
+    <section class="section contact-section" id="contact">
+      <div class="contact-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Left column -->
+          <div class="contact-info reveal">
+            <div class="section-kicker mono">
+              <span class="kicker-idx">08</span>
+              <span>FREE GROWTH AUDIT</span>
+            </div>
+            <h2 class="contact-title">
+              Ready to build your <span class="text-lime">unfair edge?</span>
+            </h2>
+            <p class="section-desc">
+              Share your site and goals. Within 48 hours we will send back a custom teardown covering wasted spend opportunities, creative hook gaps, and your fastest 90-day lever.
+            </p>
+
+            <ul class="audit-perks">
+              <li>
+                <span class="perk-check" aria-hidden="true">&#10003;</span>
+                <span>Loom walkthrough of your ad funnel &amp; landing UX</span>
+              </li>
+              <li>
+                <span class="perk-check" aria-hidden="true">&#10003;</span>
+                <span>Tracking &amp; attribution gap checklist</span>
+              </li>
+              <li>
+                <span class="perk-check" aria-hidden="true">&#10003;</span>
+                <span>Prioritized 90-day channel &amp; budget roadmap</span>
+              </li>
+            </ul>
+
+            <div class="email-card">
+              <span class="mono email-card__label">DIRECT INBOX</span>
+              <div class="email-card__row">
+                <a href="mailto:pixelcraftbyaman@outlook.com" class="email-address">pixelcraftbyaman@outlook.com</a>
+                <button
+                  type="button"
+                  class="copy-btn mono"
+                  id="copyEmailBtn"
+                  data-email="pixelcraftbyaman@outlook.com"
+                  aria-label="Copy email address pixelcraftbyaman@outlook.com"
+                >
+                  <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="7" y="7" width="10" height="10" rx="2" />
+                    <path d="M5 13H4a2 2 0 01-2-2V4a2 2 0 012-2h7a2 2 0 012 2v1" />
+                  </svg>
+                  <span id="copyBtnLabel">Copy</span>
+                </button>
+              </div>
+              <span class="email-card__note mono">Replies typically within 24 hours (IST).</span>
+            </div>
+
+            <div class="social-pills" aria-label="Connect on social channels">
+              <a href="mailto:pixelcraftbyaman@outlook.com" class="social-pill">Email &#8599;</a>
+              <a href="#work" class="social-pill">Case Studies &#8599;</a>
+              <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="social-pill">LinkedIn &#8599;</a>
+              <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-pill">X / Twitter &#8599;</a>
+              <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="social-pill">Instagram &#8599;</a>
+            </div>
+          </div>
+
+          <!-- Right column: Form -->
+          <div class="form-card reveal">
+            <form id="auditForm" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="fullName">Full Name <span class="req">*</span></label>
+                  <input type="text" id="fullName" name="fullName" autocomplete="name" placeholder="Aarav Mehta" required />
+                  <span class="field-error" id="errFullName" role="alert"></span>
+                </div>
+                <div class="field">
+                  <label for="workEmail">Work Email <span class="req">*</span></label>
+                  <input type="email" id="workEmail" name="workEmail" autocomplete="email" placeholder="aarav@company.com" required />
+                  <span class="field-error" id="errWorkEmail" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="websiteUrl">Website URL</label>
+                  <input type="url" id="websiteUrl" name="websiteUrl" placeholder="https://yourbrand.com" />
+                  <span class="field-error" id="errWebsiteUrl" role="alert"></span>
+                </div>
+                <div class="field">
+                  <label for="monthlyBudget">Monthly Ad Budget <span class="req">*</span></label>
+                  <select id="monthlyBudget" name="monthlyBudget" required>
+                    <option value="">Select range</option>
+                    <option value="Under $10k/mo">Under $10k / mo</option>
+                    <option value="$10k–$25k/mo">$10k &ndash; $25k / mo</option>
+                    <option value="$25k–$75k/mo">$25k &ndash; $75k / mo</option>
+                    <option value="$75k–$150k/mo">$75k &ndash; $150k / mo</option>
+                    <option value="$150k+/mo">$150k+ / mo</option>
+                  </select>
+                  <span class="field-error" id="errMonthlyBudget" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="field">
+                <span class="field-label" id="goalsLabel">Primary Growth Goal(s) <span class="req">*</span></span>
+                <div class="goal-pills" role="group" aria-labelledby="goalsLabel">
+                  <button type="button" class="goal-pill is-selected" data-goal="Paid Acquisition" aria-pressed="true">Paid Acquisition</button>
+                  <button type="button" class="goal-pill" data-goal="SEO & Content" aria-pressed="false">SEO &amp; Content</button>
+                  <button type="button" class="goal-pill" data-goal="CRO & Funnel" aria-pressed="false">CRO &amp; Funnel</button>
+                  <button type="button" class="goal-pill" data-goal="Creative Studio" aria-pressed="false">Creative Studio</button>
+                  <button type="button" class="goal-pill" data-goal="Full-Funnel Scale" aria-pressed="false">Full-Funnel Scale</button>
+                </div>
+                <span class="field-error" id="errGoals" role="alert"></span>
+              </div>
+
+              <div class="field">
+                <label for="message">Biggest growth bottleneck <span class="req">*</span></label>
+                <textarea id="message" name="message" rows="4" placeholder="Tell us about your current channels, targets, and what feels stuck..." required></textarea>
+                <span class="field-error" id="errMessage" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn--lime btn--lg btn--full" id="submitAuditBtn">
+                <span>Request Free Growth Audit</span>
+                <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4.5 10h11M11 5.5L15.5 10 11 14.5" />
+                </svg>
+              </button>
+
+              <p class="form-footnote mono">
+                No spam, zero automated sequences. Prefer direct email? Write to <a href="mailto:pixelcraftbyaman@outlook.com">pixelcraftbyaman@outlook.com</a>.
+              </p>
+            </form>
+
+            <!-- Confirmation State -->
+            <div class="form-success" id="formSuccess" hidden role="status" aria-live="polite">
+              <div class="success-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#070709" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12.5l4.5 4.5L19 7.5" />
+                </svg>
+              </div>
+              <h3 class="success-title">Audit brief captured.</h3>
+              <p class="success-desc" id="formSuccessMsg">
+                Thanks! Your growth audit request is ready for review. Send the pre-filled email below directly to Aman or submit another brief.
+              </p>
+              <div class="success-actions">
+                <a href="mailto:pixelcraftbyaman@outlook.com" id="mailtoDraftLink" class="btn btn--lime btn--sm">Open Email Draft &#8599;</a>
+                <button type="button" class="btn btn--ghost btn--sm" id="resetFormBtn">Submit Another Brief</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="footer-watermark" aria-hidden="true">DIGITAL WORLD</div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand">
+            <span class="brand-title">DIGITAL WORLD</span>
+            <span class="brand-sub">by Aman</span>
+          </div>
+          <p class="footer-tagline">Performance marketing, creative systems, and measurable revenue architecture.</p>
+          <a href="mailto:pixelcraftbyaman@outlook.com" class="footer-email mono">pixelcraftbyaman@outlook.com</a>
+        </div>
+
+        <div class="footer-links-wrap">
+          <div class="footer-col">
+            <div class="footer-heading mono">NAVIGATION</div>
+            <a href="#work">Case Studies</a>
+            <a href="#services">Services</a>
+            <a href="#roi-lab">ROI Lab</a>
+            <a href="#playbook">90-Day Playbook</a>
+            <a href="#blog">Blog</a>
+            <a href="#faq">FAQ</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-heading mono">STUDIO</div>
+            <span class="footer-meta mono">Base: India (Global Clients)</span>
+            <span class="footer-meta mono">Local Time: <strong id="istClock" class="text-lime">--:--:-- IST</strong></span>
+            <span class="footer-meta mono">Status: Q1 Open &middot; 2 Slots</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span class="mono footer-copy">&copy; 2026 Digital World by Aman. All rights reserved.</span>
+        <button type="button" class="back-to-top mono" id="backToTop" aria-label="Back to top">
+          <span>Back to Top</span>
+          <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M8 12.5V3.5M4 7.5L8 3.5l4 4" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== CASE STUDY MODAL ==================== -->
+  <div class="modal" id="caseModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-dialog" role="document">
+      <div class="modal-header">
+        <span class="mono modal-kicker" id="modalCategory">CASE STUDY</span>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Close case study modal">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body" id="modalBody">
+        <div class="modal-hero">
+          <img src="assets/case-aura.jpg" alt="" id="modalImg" class="modal-img" />
+          <div class="modal-hero__scrim" aria-hidden="true"></div>
+          <div class="modal-hero__content">
+            <h3 class="modal-title" id="modalTitle">Aura Botanics</h3>
+            <div class="modal-sub mono" id="modalTimeframe">90-Day Engagement &middot; Paid Social + Creative</div>
+          </div>
+        </div>
+
+        <div class="modal-metrics" id="modalMetrics"></div>
+
+        <div class="modal-sections">
+          <div class="modal-block">
+            <h4 class="mono modal-block__label">THE CHALLENGE</h4>
+            <p id="modalChallenge"></p>
+          </div>
+          <div class="modal-block">
+            <h4 class="mono modal-block__label">THE STRATEGY</h4>
+            <p id="modalStrategy"></p>
+          </div>
+        </div>
+
+        <div class="modal-block modal-block--channels">
+          <h4 class="mono modal-block__label">CHANNEL ALLOCATION &amp; IMPACT</h4>
+          <div class="channel-bars" id="modalChannels"></div>
+        </div>
+
+        <div class="modal-cta-row">
+          <a href="#contact" class="btn btn--lime btn--sm" id="modalAuditCta">Build a Similar Playbook &#8599;</a>
+          <div class="modal-nav">
+            <button type="button" class="btn btn--ghost btn--sm" id="modalPrev" aria-label="Previous case study">&larr; Prev</button>
+            <button type="button" class="btn btn--ghost btn--sm" id="modalNext" aria-label="Next case study">Next &rarr;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <span class="toast-dot" aria-hidden="true"></span>
+    <span id="toastText">Copied to clipboard</span>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

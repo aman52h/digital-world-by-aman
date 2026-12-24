@@ -3275,6 +3275,170 @@ a {
 }
 
 /* ==========================================================================
+   RETAINER PRICING SECTION (INDIA 2026 INR)
+   ========================================================================== */
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.35rem;
+  align-items: stretch;
+}
+
+.pricing-card {
+  position: relative;
+  padding: clamp(1.65rem, 2.6vw, 2.2rem);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  background: linear-gradient(165deg, var(--surface-elev) 0%, var(--surface) 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+  transition: transform 0.35s var(--ease-spring), border-color 0.3s var(--ease-out), box-shadow 0.35s var(--ease-out);
+}
+
+.pricing-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-strong);
+}
+
+.pricing-card--featured {
+  border-color: var(--lime-border);
+  background: linear-gradient(170deg, rgba(212, 255, 63, 0.085) 0%, var(--surface) 44%, #0c0c11 100%);
+  box-shadow: 0 28px 70px -28px rgba(212, 255, 63, 0.22);
+}
+
+.pricing-card--featured:hover {
+  border-color: var(--lime);
+  box-shadow: 0 32px 76px -26px rgba(212, 255, 63, 0.3);
+}
+
+.pricing-popular {
+  position: absolute;
+  top: 1.35rem;
+  right: 1.35rem;
+  padding: 0.28rem 0.68rem;
+  border-radius: var(--radius-pill);
+  background: var(--lime);
+  color: #070709;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.pricing-card__head {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.pricing-tier {
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+}
+
+.pricing-name {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.38rem, 1.9vw, 1.68rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--text);
+}
+
+.pricing-fit {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.pricing-price-block {
+  padding-block: 1.15rem;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.pricing-amount {
+  font-family: var(--font-display);
+  font-size: clamp(2.15rem, 3.2vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+}
+
+.pricing-period {
+  margin-left: 0.28rem;
+  font-size: 0.88rem;
+  font-weight: 400;
+  color: var(--muted);
+  letter-spacing: 0;
+}
+
+.pricing-note {
+  font-size: 0.7rem;
+  color: var(--muted-dim);
+}
+
+.pricing-features {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.72rem;
+  flex: 1;
+}
+
+.pricing-features li {
+  position: relative;
+  padding-left: 1.55rem;
+  font-size: 0.9rem;
+  line-height: 1.48;
+  color: var(--text-soft);
+}
+
+.pricing-features li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--lime);
+}
+
+.pricing-cta {
+  margin-top: 0.35rem;
+}
+
+.pricing-footnote {
+  margin-top: 1.75rem;
+  padding: 1.05rem 1.35rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.02);
+  text-align: center;
+}
+
+.pricing-footnote p {
+  margin: 0;
+  font-size: 0.74rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.pricing-footnote strong {
+  color: var(--text);
+}
+
+/* ==========================================================================
    RESPONSIVE BREAKPOINTS (1920px+ -> 360px)
    ========================================================================== */
 @media (max-width: 1120px) {
@@ -3327,8 +3491,13 @@ a {
   }
 
   .cases-grid,
-  .blog-grid {
+  .blog-grid,
+  .pricing-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pricing-card--featured {
+    grid-column: span 2;
   }
 
   .stats-strip {
@@ -3408,8 +3577,19 @@ a {
   .cases-grid.is-filtered,
   .blog-grid,
   .blog-grid.is-filtered,
-  .continue-grid {
+  .continue-grid,
+  .pricing-grid {
     grid-template-columns: 1fr;
+  }
+
+  .pricing-card--featured {
+    grid-column: span 1;
+  }
+
+  .pricing-popular {
+    position: static;
+    align-self: flex-start;
+    margin-bottom: -0.65rem;
   }
 
   .article-back-link {
@@ -3484,6 +3664,7 @@ a {
   .blog-card,
   .blog-img,
   .blog-arrow,
+  .pricing-card,
   .bento-card,
   .faq-panel,
   .bar-fill,

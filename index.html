@@ -45,7 +45,7 @@
         <a href="#work" class="nav-link">Work</a>
         <a href="#services" class="nav-link">Services</a>
         <a href="#roi-lab" class="nav-link">ROI Lab</a>
-        <a href="#playbook" class="nav-link">Playbook</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
         <a href="#blog" class="nav-link">Blog</a>
         <a href="#faq" class="nav-link">FAQ</a>
       </nav>
@@ -86,9 +86,10 @@
       <a href="#work" class="mobile-nav-link"><span>01</span>Work</a>
       <a href="#services" class="mobile-nav-link"><span>02</span>Services</a>
       <a href="#roi-lab" class="mobile-nav-link"><span>03</span>ROI Lab</a>
-      <a href="#playbook" class="mobile-nav-link"><span>04</span>Playbook</a>
-      <a href="#blog" class="mobile-nav-link"><span>05</span>Blog</a>
-      <a href="#faq" class="mobile-nav-link"><span>06</span>FAQ</a>
+      <a href="#pricing" class="mobile-nav-link"><span>04</span>Pricing</a>
+      <a href="#playbook" class="mobile-nav-link"><span>05</span>Playbook</a>
+      <a href="#blog" class="mobile-nav-link"><span>06</span>Blog</a>
+      <a href="#faq" class="mobile-nav-link"><span>07</span>FAQ</a>
     </nav>
     <div class="mobile-drawer__footer">
       <div class="availability-badge availability-badge--block">
@@ -194,7 +195,7 @@
         <div class="stats-strip reveal" aria-label="Agency performance metrics">
           <div class="stat-item">
             <div class="stat-value">
-              <span class="stat-prefix">$</span><span class="counter" data-target="48" data-decimals="0">48</span><span class="stat-suffix text-lime">M+</span>
+              <span class="stat-prefix">&#8377;</span><span class="counter" data-target="140" data-decimals="0">140</span><span class="stat-suffix text-lime">Cr+</span>
             </div>
             <div class="stat-label mono">Revenue Driven</div>
           </div>
@@ -411,7 +412,7 @@
             </div>
             <h3 class="bento-title">Analytics &amp; Attribution</h3>
             <p class="bento-desc">
-              Clean server-side tracking, CRM revenue sync, and executive Looker/Sheet dashboards so every rupee or dollar spent maps straight to realized cash.
+              Clean server-side tracking, CRM revenue sync, and executive Looker/Sheet dashboards so every rupee spent maps straight to realized cash.
             </p>
             <div class="tag-row">
               <span class="tag">Server-Side CAPI</span>
@@ -445,28 +446,28 @@
             <div class="control-group">
               <div class="control-header">
                 <label for="spendSlider" class="control-label">Monthly Ad Spend</label>
-                <output for="spendSlider" id="spendDisplay" class="control-output mono">$50,000</output>
+                <output for="spendSlider" id="spendDisplay" class="control-output mono">&#8377;3,00,000</output>
               </div>
               <input
                 type="range"
                 id="spendSlider"
                 class="range-slider"
-                min="5000"
-                max="250000"
-                step="5000"
-                value="50000"
+                min="50000"
+                max="5000000"
+                step="25000"
+                value="300000"
               />
               <div class="range-scale mono" aria-hidden="true">
-                <span>$5k</span>
-                <span>$75k</span>
-                <span>$150k</span>
-                <span>$250k</span>
+                <span>&#8377;50k</span>
+                <span>&#8377;10L</span>
+                <span>&#8377;25L</span>
+                <span>&#8377;50L</span>
               </div>
               <div class="preset-row" aria-label="Quick ad spend presets">
-                <button type="button" class="preset-btn" data-spend="15000">$15k</button>
-                <button type="button" class="preset-btn is-active" data-spend="50000">$50k</button>
-                <button type="button" class="preset-btn" data-spend="100000">$100k</button>
-                <button type="button" class="preset-btn" data-spend="200000">$200k</button>
+                <button type="button" class="preset-btn" data-spend="100000">&#8377;1L</button>
+                <button type="button" class="preset-btn is-active" data-spend="300000">&#8377;3L</button>
+                <button type="button" class="preset-btn" data-spend="1000000">&#8377;10L</button>
+                <button type="button" class="preset-btn" data-spend="2500000">&#8377;25L</button>
               </div>
             </div>
 
@@ -512,8 +513,8 @@
           <div class="roi-results" aria-live="polite">
             <div class="roi-primary">
               <div class="roi-kicker mono">EST. MONTHLY REVENUE</div>
-              <div class="roi-big-num" id="roiMonthlyRev">$294,400</div>
-              <div class="roi-subline" id="roiDeltaLine">+$119,400 vs. typical 3.5&times; unmanaged baseline</div>
+              <div class="roi-big-num" id="roiMonthlyRev">&#8377;17,66,400</div>
+              <div class="roi-subline" id="roiDeltaLine">+&#8377;7,16,400/mo vs. typical 3.5&times; unmanaged baseline</div>
             </div>
 
             <div class="roi-metrics-grid">
@@ -527,7 +528,7 @@
               </div>
               <div class="roi-mini roi-mini--wide">
                 <span class="mono roi-mini__label">PROJECTED 12-MONTH IMPACT</span>
-                <span class="roi-mini__value" id="roiAnnual">$3.53M</span>
+                <span class="roi-mini__value" id="roiAnnual">&#8377;2.12Cr</span>
               </div>
             </div>
 
@@ -535,7 +536,7 @@
               <div class="bar-row">
                 <div class="bar-row__meta mono">
                   <span>Unmanaged Baseline</span>
-                  <span id="roiBaseLabel">$175,000/mo</span>
+                  <span id="roiBaseLabel">&#8377;10,50,000/mo</span>
                 </div>
                 <div class="bar-track">
                   <div class="bar-fill bar-fill--muted" id="roiBaseBar" style="width: 59%;"></div>
@@ -544,7 +545,7 @@
               <div class="bar-row">
                 <div class="bar-row__meta mono">
                   <span class="text-lime">Digital World System</span>
-                  <span class="text-lime" id="roiTargetLabel">$294,400/mo</span>
+                  <span class="text-lime" id="roiTargetLabel">&#8377;17,66,400/mo</span>
                 </div>
                 <div class="bar-track">
                   <div class="bar-fill bar-fill--lime" id="roiTargetBar" style="width: 100%;"></div>
@@ -560,13 +561,118 @@
       </div>
     </section>
 
+    <!-- ==================== RETAINER PRICING (INDIA 2026) ==================== -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-kicker mono">
+            <span class="kicker-idx">03</span>
+            <span>TRANSPARENT PRICING &middot; INDIA 2026</span>
+          </div>
+          <div class="section-head__grid">
+            <h2 class="section-title">Clear retainers. <span class="title-accent">Zero hidden fees.</span></h2>
+            <p class="section-desc">
+              Built around Indian D2C, clinic, B2B SaaS, and enterprise unit economics. Pick a sprint tier that matches your current ad spend and growth velocity.
+            </p>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Plan 01: Growth Starter -->
+          <article class="pricing-card spotlight-card reveal">
+            <div class="pricing-card__head">
+              <div class="pricing-tier mono">PLAN 01 &middot; STARTER</div>
+              <h3 class="pricing-name">Growth Starter</h3>
+              <p class="pricing-fit">Best for early D2C brands, clinics &amp; high-intent local businesses.</p>
+            </div>
+            <div class="pricing-price-block">
+              <div class="pricing-amount">&#8377;45,000<span class="pricing-period mono">/mo</span></div>
+              <div class="pricing-note mono">Excl. 18% GST &middot; Ad spend separate</div>
+            </div>
+            <ul class="pricing-features">
+              <li>1 core ad platform (Meta <em>or</em> Google Ads)</li>
+              <li>SEO foundation &amp; technical hygiene</li>
+              <li>GA4, GTM &amp; Pixel conversion setup</li>
+              <li>Bi-weekly optimization &amp; monthly ROI report</li>
+              <li>Direct Slack/WhatsApp channel with Aman</li>
+            </ul>
+            <a
+              href="#contact"
+              class="btn btn--ghost btn--full pricing-cta"
+              data-budget-select="₹40,000 – ₹75,000 / mo"
+            >Start with Starter</a>
+          </article>
+
+          <!-- Plan 02: Performance Scale (Featured) -->
+          <article class="pricing-card pricing-card--featured spotlight-card reveal">
+            <span class="pricing-popular mono">MOST POPULAR</span>
+            <div class="pricing-card__head">
+              <div class="pricing-tier mono text-lime">PLAN 02 &middot; SCALE</div>
+              <h3 class="pricing-name">Performance Scale</h3>
+              <p class="pricing-fit">Best for scaling D2C &amp; B2B brands spending &#8377;3L&ndash;&#8377;15L/mo on ads.</p>
+            </div>
+            <div class="pricing-price-block">
+              <div class="pricing-amount text-lime">&#8377;95,000<span class="pricing-period mono">/mo</span></div>
+              <div class="pricing-note mono">Or 10% of ad spend, whichever is higher</div>
+            </div>
+            <ul class="pricing-features">
+              <li>Meta + Google Ads full-funnel management</li>
+              <li>Technical SEO + AI Answer Engine (GEO)</li>
+              <li>Weekly creative sprints (hooks, statics &amp; reels)</li>
+              <li>CRO audit &amp; landing page optimization</li>
+              <li>Dedicated senior strategist led by Aman</li>
+              <li>Live weekly attribution &amp; revenue sheet</li>
+            </ul>
+            <a
+              href="#contact"
+              class="btn btn--lime btn--full pricing-cta"
+              data-budget-select="₹75,000 – ₹1,50,000 / mo"
+            >Scale My Brand &#8599;</a>
+          </article>
+
+          <!-- Plan 03: Full-Funnel Partner -->
+          <article class="pricing-card spotlight-card reveal">
+            <div class="pricing-card__head">
+              <div class="pricing-tier mono">PLAN 03 &middot; PARTNER</div>
+              <h3 class="pricing-name">Full-Funnel Partner</h3>
+              <p class="pricing-fit">Built for national &amp; enterprise brands dominating category demand.</p>
+            </div>
+            <div class="pricing-price-block">
+              <div class="pricing-amount">&#8377;2,50,000<span class="pricing-period mono">/mo</span></div>
+              <div class="pricing-note mono">Excl. 18% GST &middot; Custom SLA available</div>
+            </div>
+            <ul class="pricing-features">
+              <li>Multi-channel Meta, Google, YouTube &amp; LinkedIn</li>
+              <li>Full performance creative &amp; motion studio</li>
+              <li>Custom high-converting landing page builds</li>
+              <li>Server-side CAPI &amp; multi-touch attribution</li>
+              <li>Executive weekly growth war-room call</li>
+              <li>Lifecycle email/SMS retention architecture</li>
+            </ul>
+            <a
+              href="#contact"
+              class="btn btn--ghost btn--full pricing-cta"
+              data-budget-select="₹1,50,000 – ₹3,00,000 / mo"
+            >Book Partner Call</a>
+          </article>
+        </div>
+
+        <div class="pricing-footnote reveal">
+          <p class="mono">
+            <strong>Transparent billing:</strong> Ad spend is paid directly to Google/Meta (separate from retainer). Prices exclude 18% GST.
+            Unbundled channel retainers start at <span class="text-lime">SEO &#8377;20,000/mo</span> &middot; <span class="text-lime">Google Ads &#8377;20,000/mo</span> &middot; <span class="text-lime">Meta Ads &#8377;25,000/mo</span>.
+          </p>
+        </div>
+      </div>
+    </section>
+
     <!-- ==================== CASE STUDIES ==================== -->
-    <section class="section" id="work">
+    <section class="section section--tinted" id="work">
       <div class="container">
         <div class="section-head section-head--row reveal">
           <div>
             <div class="section-kicker mono">
-              <span class="kicker-idx">03</span>
+              <span class="kicker-idx">04</span>
               <span>SELECTED WORK</span>
             </div>
             <h2 class="section-title">Proof over promises.</h2>
@@ -715,11 +821,11 @@
     </section>
 
     <!-- ==================== 90-DAY PLAYBOOK ==================== -->
-    <section class="section section--tinted" id="playbook">
+    <section class="section" id="playbook">
       <div class="container">
         <div class="section-head reveal">
           <div class="section-kicker mono">
-            <span class="kicker-idx">04</span>
+            <span class="kicker-idx">05</span>
             <span>90-DAY PLAYBOOK</span>
           </div>
           <div class="section-head__grid">
@@ -815,12 +921,12 @@
     </section>
 
     <!-- ==================== TESTIMONIALS + FAQ ==================== -->
-    <section class="section" id="testimonials">
+    <section class="section section--tinted" id="testimonials">
       <div class="container">
         <div class="section-head section-head--row reveal">
           <div>
             <div class="section-kicker mono">
-              <span class="kicker-idx">05</span>
+              <span class="kicker-idx">06</span>
               <span>CLIENT VOICES</span>
             </div>
             <h2 class="section-title">What founders say after 90 days.</h2>
@@ -905,12 +1011,12 @@
     </section>
 
     <!-- ==================== EDITORIAL BLOG ==================== -->
-    <section class="section section--tinted" id="blog">
+    <section class="section" id="blog">
       <div class="container">
         <div class="section-head section-head--row reveal">
           <div>
             <div class="section-kicker mono">
-              <span class="kicker-idx">06</span>
+              <span class="kicker-idx">07</span>
               <span>JOURNAL &amp; PLAYBOOKS</span>
             </div>
             <h2 class="section-title">Sharp briefs on <span class="title-accent">modern growth.</span></h2>
@@ -1043,12 +1149,12 @@
     </section>
 
     <!-- FAQ -->
-    <section class="section" id="faq">
+    <section class="section section--tinted" id="faq">
       <div class="container">
         <div class="faq-layout">
           <div class="faq-intro reveal">
             <div class="section-kicker mono">
-              <span class="kicker-idx">07</span>
+              <span class="kicker-idx">08</span>
               <span>FAQ</span>
             </div>
             <h2 class="section-title">Straight answers before we talk.</h2>
@@ -1061,12 +1167,12 @@
           <div class="faq-list reveal" id="faqList">
             <div class="faq-item">
               <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faqPanel1" id="faqBtn1">
-                <span>What minimum monthly ad spend makes sense to work together?</span>
+                <span>What are your monthly retainer rates and minimum ad spend?</span>
                 <span class="faq-plus" aria-hidden="true"></span>
               </button>
               <div class="faq-panel is-open" id="faqPanel1" role="region" aria-labelledby="faqBtn1">
                 <div class="faq-panel__inner">
-                  <p>Our full-funnel growth sprints deliver the fastest payback for brands investing at least $10k–$15k/month in paid media (or ready to deploy that post-audit). Earlier-stage teams can still book a one-time Growth Audit to tighten tracking, positioning, and landing pages first.</p>
+                  <p>Retainers start at <strong>&#8377;45,000/mo</strong> (Growth Starter), <strong>&#8377;95,000/mo</strong> (Performance Scale, ideal for &#8377;3L&ndash;&#8377;15L/mo ad spend), and <strong>&#8377;2,50,000/mo</strong> (Full-Funnel Partner). Ad spend is paid directly to Google/Meta and 18% GST applies on agency fees. Unbundled channel retainers start from &#8377;20,000/mo.</p>
                 </div>
               </div>
             </div>
@@ -1114,7 +1220,7 @@
               </button>
               <div class="faq-panel" id="faqPanel5" role="region" aria-labelledby="faqBtn5">
                 <div class="faq-panel__inner">
-                  <p>Engagements start with an initial 90-day sprint to properly execute all four playbook phases, then roll month-to-month with transparent flat-fee or hybrid performance pricing agreed upfront. You retain 100% ownership of all ad accounts, data, and creative assets.</p>
+                  <p>Engagements start with an initial 90-day sprint to properly execute all four playbook phases, then roll month-to-month with transparent INR flat-fee or hybrid performance pricing (18% GST extra; ad spend paid directly to platforms). You retain 100% ownership of all ad accounts, data, and creative assets.</p>
                 </div>
               </div>
             </div>
@@ -1131,7 +1237,7 @@
           <!-- Left column -->
           <div class="contact-info reveal">
             <div class="section-kicker mono">
-              <span class="kicker-idx">08</span>
+              <span class="kicker-idx">09</span>
               <span>FREE GROWTH AUDIT</span>
             </div>
             <h2 class="contact-title">
@@ -1209,14 +1315,13 @@
                   <span class="field-error" id="errWebsiteUrl" role="alert"></span>
                 </div>
                 <div class="field">
-                  <label for="monthlyBudget">Monthly Ad Budget <span class="req">*</span></label>
+                  <label for="monthlyBudget">Monthly Retainer Budget <span class="req">*</span></label>
                   <select id="monthlyBudget" name="monthlyBudget" required>
                     <option value="">Select range</option>
-                    <option value="Under $10k/mo">Under $10k / mo</option>
-                    <option value="$10k–$25k/mo">$10k &ndash; $25k / mo</option>
-                    <option value="$25k–$75k/mo">$25k &ndash; $75k / mo</option>
-                    <option value="$75k–$150k/mo">$75k &ndash; $150k / mo</option>
-                    <option value="$150k+/mo">$150k+ / mo</option>
+                    <option value="₹40,000 – ₹75,000 / mo">&#8377;40,000 &ndash; &#8377;75,000 / mo</option>
+                    <option value="₹75,000 – ₹1,50,000 / mo" selected>&#8377;75,000 &ndash; &#8377;1,50,000 / mo</option>
+                    <option value="₹1,50,000 – ₹3,00,000 / mo">&#8377;1,50,000 &ndash; &#8377;3,00,000 / mo</option>
+                    <option value="₹3,00,000+ / mo (Enterprise)">&#8377;3,00,000+ / mo (Enterprise)</option>
                   </select>
                   <span class="field-error" id="errMonthlyBudget" role="alert"></span>
                 </div>
@@ -1294,6 +1399,7 @@
             <a href="#work">Case Studies</a>
             <a href="#services">Services</a>
             <a href="#roi-lab">ROI Lab</a>
+            <a href="#pricing">Pricing</a>
             <a href="#playbook">90-Day Playbook</a>
             <a href="#blog">Blog</a>
             <a href="#faq">FAQ</a>

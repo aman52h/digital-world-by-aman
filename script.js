@@ -11,17 +11,17 @@
   /* ------------------------------------------------------------------------
      Utility Helpers
      ------------------------------------------------------------------------ */
-  const formatUSD = (value) =>
-    new Intl.NumberFormat('en-US', {
+  const formatINR = (value) =>
+    new Intl.NumberFormat('en-IN', {
       style: 'currency',
-      currency: 'USD',
+      currency: 'INR',
       maximumFractionDigits: 0,
     }).format(Math.round(value));
 
-  const formatCompactUSD = (value) => {
-    if (value >= 1_000_000) return `$${(value / 1_000_000).toFixed(2)}M`;
-    if (value >= 1_000) return `$${Math.round(value / 1_000)}K`;
-    return formatUSD(value);
+  const formatCompactINR = (value) => {
+    if (value >= 10_000_000) return `₹${(value / 10_000_000).toFixed(2)}Cr`;
+    if (value >= 100_000) return `₹${(value / 100_000).toFixed(2)}L`;
+    return formatINR(value);
   };
 
   let toastTimer = null;
@@ -258,7 +258,7 @@
   };
 
   let roiState = {
-    spend: 50000,
+    spend: 300000,
     channel: 'full-funnel',
     upliftOn: true,
     prevMonthly: 0,
@@ -273,7 +273,7 @@
     const pct = ((roiState.spend - min) / (max - min)) * 100;
     spendSlider.style.setProperty('--fill', `${pct.toFixed(1)}%`);
 
-    if (spendDisplay) spendDisplay.textContent = formatUSD(roiState.spend);
+    if (spendDisplay) spendDisplay.textContent = formatINR(roiState.spend);
 
     presetBtns.forEach((btn) => {
       btn.classList.toggle('is-active', Number(btn.dataset.spend) === roiState.spend);
@@ -289,21 +289,21 @@
     const liftPct = ((projectedRev - baselineRev) / baselineRev) * 100;
 
     if (animate) {
-      animateValue(roiMonthlyRev, roiState.prevMonthly || projectedRev * 0.85, projectedRev, 420, formatUSD);
+      animateValue(roiMonthlyRev, roiState.prevMonthly || projectedRev * 0.85, projectedRev, 420, formatINR);
       animateValue(roiRoas, roiState.prevRoas || projectedRoas * 0.9, projectedRoas, 420, (v) => `${v.toFixed(1)}×`);
-      animateValue(roiAnnual, roiState.prevAnnual || annualImpact * 0.85, annualImpact, 460, formatCompactUSD);
+      animateValue(roiAnnual, roiState.prevAnnual || annualImpact * 0.85, annualImpact, 460, formatCompactINR);
     } else {
-      if (roiMonthlyRev) roiMonthlyRev.textContent = formatUSD(projectedRev);
+      if (roiMonthlyRev) roiMonthlyRev.textContent = formatINR(projectedRev);
       if (roiRoas) roiRoas.textContent = `${projectedRoas.toFixed(1)}×`;
-      if (roiAnnual) roiAnnual.textContent = formatCompactUSD(annualImpact);
+      if (roiAnnual) roiAnnual.textContent = formatCompactINR(annualImpact);
     }
 
     if (roiLift) roiLift.textContent = `+${Math.round(liftPct)}%`;
     if (roiDeltaLine) {
-      roiDeltaLine.textContent = `+${formatUSD(deltaMonthly)}/mo vs. typical ${model.unmanagedRoas.toFixed(1)}× unmanaged baseline`;
+      roiDeltaLine.textContent = `+${formatINR(deltaMonthly)}/mo vs. typical ${model.unmanagedRoas.toFixed(1)}× unmanaged baseline`;
     }
-    if (roiBaseLabel) roiBaseLabel.textContent = `${formatUSD(baselineRev)}/mo`;
-    if (roiTargetLabel) roiTargetLabel.textContent = `${formatUSD(projectedRev)}/mo`;
+    if (roiBaseLabel) roiBaseLabel.textContent = `${formatINR(baselineRev)}/mo`;
+    if (roiTargetLabel) roiTargetLabel.textContent = `${formatINR(projectedRev)}/mo`;
 
     const baseWidth = Math.max(12, Math.min(100, (baselineRev / projectedRev) * 100));
     if (roiBaseBar) roiBaseBar.style.width = `${baseWidth.toFixed(1)}%`;
@@ -368,7 +368,7 @@
         { val: '+37%', lbl: 'Checkout CVR' },
       ],
       challenge:
-        'Aura Botanics plateaued at $42k/month in ad spend as rising Meta CPMs and generic studio photography pushed customer acquisition cost past first-order profitability.',
+        'Aura Botanics plateaued at ₹12L/month in ad spend as rising Meta CPMs and generic studio photography pushed customer acquisition cost past first-order profitability.',
       strategy:
         'We replaced fragmented ad sets with a consolidated Advantage+ structure fueled by 18 creator-led hook variants per month, introduced a 45-second skin routine quiz lander, and synced server-side CAPI events to optimize for high-margin bundles.',
       channels: [
@@ -418,7 +418,7 @@
       strategy:
         'We architected a two-phase waitlist funnel—pairing high-energy motion teasers on YouTube and Reels with city-targeted reservation search ads, urgency-driven email drops, and real-time cohort pacing across metro launch hubs.',
       channels: [
-        { name: 'Meta Reels & Teaser Sprints', share: 44, note: '44% Spend · $2.80 CPL' },
+        { name: 'Meta Reels & Teaser Sprints', share: 44, note: '44% Spend · ₹180 CPL' },
         { name: 'YouTube In-Stream & Shorts', share: 32, note: '32% Spend · 3.1M Views' },
         { name: 'Metro Search & Email Launch', share: 24, note: '24% Spend · 4.9× ROAS' },
       ],
@@ -879,6 +879,7 @@
 
   resetFormBtn?.addEventListener('click', () => {
     auditForm?.reset();
+    if (monthlyBudget) monthlyBudget.value = '₹75,000 – ₹1,50,000 / mo';
     goalPills.forEach((p, idx) => {
       const sel = idx === 0;
       p.classList.toggle('is-selected', sel);
@@ -893,6 +894,21 @@
     if (formSuccess) formSuccess.hidden = true;
     if (auditForm) auditForm.hidden = false;
     fullName?.focus();
+  });
+
+  /* ------------------------------------------------------------------------
+     Pricing Plan CTAs → Pre-select Matching Budget Option in Contact Form
+     ------------------------------------------------------------------------ */
+  document.querySelectorAll('.pricing-cta[data-budget-select]').forEach((cta) => {
+    cta.addEventListener('click', () => {
+      const targetBudget = cta.dataset.budgetSelect;
+      if (monthlyBudget && targetBudget) {
+        monthlyBudget.value = targetBudget;
+        monthlyBudget.setAttribute('aria-invalid', 'false');
+        if (errors.monthlyBudget) errors.monthlyBudget.textContent = '';
+        showToast(`Selected retainer tier: ${targetBudget}`);
+      }
+    });
   });
 
   /* ------------------------------------------------------------------------

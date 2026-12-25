@@ -75,6 +75,24 @@
       "status": "queued",
       "publishedAt": null,
       "url": ""
+    },
+    {
+      "id": "SCH-05",
+      "slotLabel": "26 Dec · 10:00 AM IST",
+      "publishAt": "2026-12-26T10:00:00+05:30",
+      "slug": "agentic-ai-upi-checkouts-india",
+      "title": "Agentic AI & UPI: Preparing Checkouts for Autonomous Shoppers",
+      "categoryLabel": "Analytics & AI",
+      "categorySlug": "analytics-ai",
+      "excerpt": "Expose exact INR pricing, live stock, and Product schema while closing buyers smoothly via guest checkout and one-tap UPI Intent.",
+      "wordCount": 403,
+      "readTime": "2 min read",
+      "dateLabel": "Dec 2026",
+      "image": "blog-8.jpg",
+      "imageAlt": "Agentic AI and UPI autonomous checkout editorial visual showing a glowing AI neural orb connecting product cards to an instant payment ring",
+      "status": "queued",
+      "publishedAt": null,
+      "url": ""
     }
   ]
 }

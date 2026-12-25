@@ -3016,6 +3016,20 @@ a {
   font-weight: 600;
 }
 
+.reader-prose a {
+  color: var(--lime);
+  text-decoration: underline;
+  text-decoration-color: rgba(212, 255, 63, 0.42);
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1.5px;
+  transition: text-decoration-color 0.2s var(--ease-out), color 0.2s var(--ease-out);
+}
+
+.reader-prose a:hover {
+  color: #e4ff7a;
+  text-decoration-color: var(--lime);
+}
+
 .reader-prose ul {
   margin: 0.6rem 0 1.25rem;
   padding-left: 1.2rem;

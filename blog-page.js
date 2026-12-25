@@ -92,11 +92,17 @@
     }
   });
 
-  /* Smooth Scroll Reveals */
+  /* Smooth Scroll Reveals (never hide tall article content on load) */
   const revealItems = Array.from(document.querySelectorAll('.reveal'));
+  const immediateEls = Array.from(
+    document.querySelectorAll('.article-hero__inner, .article-hero-frame, .article-prose')
+  );
+  immediateEls.forEach((el) => el.classList.add('is-visible'));
+
+  const remainingReveals = revealItems.filter((el) => !el.classList.contains('is-visible'));
   if (prefersReducedMotion || !('IntersectionObserver' in window)) {
-    revealItems.forEach((el) => el.classList.add('is-visible'));
-  } else {
+    remainingReveals.forEach((el) => el.classList.add('is-visible'));
+  } else if (remainingReveals.length) {
     const obs = new IntersectionObserver(
       (entries, observer) => {
         entries.forEach((entry) => {
@@ -105,9 +111,9 @@
           observer.unobserve(entry.target);
         });
       },
-      { threshold: 0.1, rootMargin: '0px 0px -24px 0px' }
+      { threshold: 0.01, rootMargin: '0px 0px -12px 0px' }
     );
-    revealItems.forEach((el) => obs.observe(el));
+    remainingReveals.forEach((el) => obs.observe(el));
   }
 
   /* Cursor-Tracking Spotlight Glow */

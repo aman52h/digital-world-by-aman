@@ -3260,6 +3260,13 @@ a {
   line-height: 1.76;
 }
 
+.article-hero__inner.reveal,
+.article-hero-frame.reveal,
+.article-prose.reveal {
+  opacity: 1;
+  transform: none;
+}
+
 .article-cta {
   margin-top: 2.5rem;
 }

@@ -3,12 +3,16 @@ name: Auto-Publish Scheduled Blogs
 on:
   schedule:
     # GitHub cron runs in UTC (IST = UTC + 5:30)
-    # 10:00 AM IST
-    - cron: '30 4 * * *'
-    # 05:00 PM IST
-    - cron: '30 11 * * *'
-    # 09:00 PM IST
-    - cron: '30 15 * * *'
+    # Off-peak minutes (+2m and +17m retry) avoid :00/:30 queue collisions; script is 100% idempotent.
+    # 10:00 AM IST window (10:02 & 10:17 IST)
+    - cron: '32 4 * * *'
+    - cron: '47 4 * * *'
+    # 05:00 PM IST window (17:02 & 17:17 IST)
+    - cron: '32 11 * * *'
+    - cron: '47 11 * * *'
+    # 09:00 PM IST window (21:02 & 21:17 IST)
+    - cron: '32 15 * * *'
+    - cron: '47 15 * * *'
   workflow_dispatch:
     inputs:
       force_id:

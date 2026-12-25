@@ -1,0 +1,142 @@
+name: Auto-Publish Scheduled Blogs
+
+on:
+  schedule:
+    # GitHub cron runs in UTC (IST = UTC + 5:30)
+    # 10:00 AM IST
+    - cron: '30 4 * * *'
+    # 05:00 PM IST
+    - cron: '30 11 * * *'
+    # 09:00 PM IST
+    - cron: '30 15 * * *'
+  workflow_dispatch:
+    inputs:
+      force_id:
+        description: 'Optional slot ID to publish immediately (e.g. SCH-04)'
+        required: false
+        default: ''
+      dry_run:
+        description: 'Preview only without committing or deploying'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: auto-publish-blogs
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Publish due scheduled blogs
+        id: publish
+        env:
+          DRY_RUN: ${{ inputs.dry_run }}
+          FORCE_ID: ${{ inputs.force_id }}
+        run: |
+          ARGS=()
+          if [ "$DRY_RUN" = "true" ]; then
+            ARGS+=(--dry-run)
+          fi
+          if [ -n "$FORCE_ID" ]; then
+            ARGS+=(--force-id "$FORCE_ID")
+          fi
+          node scripts/publish-scheduled.mjs "${ARGS[@]}"
+
+      - name: Commit and push published changes
+        if: steps.publish.outputs.published_count != '0' && inputs.dry_run != true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No file changes to commit."
+            exit 0
+          fi
+          git commit -m "Auto-publish scheduled blog(s): ${{ steps.publish.outputs.published_ids }}"
+          git push origin main
+
+      - name: Trigger GitHub Pages rebuild
+        if: steps.publish.outputs.published_count != '0' && inputs.dry_run != true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST "repos/${{ github.repository }}/pages/builds"
+          echo "Requested GitHub Pages build for ${{ github.repository }}"
+
+      - name: Send optional email alert (SMTP via GitHub Secrets)
+        if: steps.publish.outputs.published_count != '0' && inputs.dry_run != true
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          ALERT_TO: ${{ secrets.ALERT_TO }}
+          PUBLISHED_IDS: ${{ steps.publish.outputs.published_ids }}
+          PUBLISHED_SUMMARY: ${{ steps.publish.outputs.published_summary }}
+        run: |
+          if [ -z "$SMTP_HOST" ] || [ -z "$SMTP_USER" ] || [ -z "$SMTP_PASS" ]; then
+            echo "SMTP secrets not configured — skipping email alert." >> "$GITHUB_STEP_SUMMARY"
+            echo "To enable automatic email alerts, add SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, ALERT_TO in Repo Settings -> Secrets and variables -> Actions." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          TO_ADDR="${ALERT_TO:-amandugg59@gmail.com}"
+          python3 - <<'PY'
+          import os, smtplib
+          from email.message import EmailMessage
+
+          host = os.environ["SMTP_HOST"]
+          port = int(os.environ.get("SMTP_PORT") or "587")
+          user = os.environ["SMTP_USER"]
+          password = os.environ["SMTP_PASS"]
+          to_addr = os.environ.get("ALERT_TO") or "amandugg59@gmail.com"
+          ids = os.environ.get("PUBLISHED_IDS", "")
+          summary = os.environ.get("PUBLISHED_SUMMARY", "")
+
+          msg = EmailMessage()
+          msg["Subject"] = f"New Blog Published on Digital World by Aman ({ids})"
+          msg["From"] = user
+          msg["To"] = to_addr
+          msg.set_content(
+              "Your scheduled blog post(s) have been auto-published to GitHub Pages:\n\n"
+              f"{summary}\n\n"
+              "Site: https://aman52h.github.io/digital-world-by-aman/#blog\n"
+          )
+
+          with smtplib.SMTP(host, port, timeout=30) as s:
+              s.starttls()
+              s.login(user, password)
+              s.send_message(msg)
+          print(f"Email alert sent to {to_addr}")
+          PY
+
+      - name: Write job summary
+        env:
+          PUBLISHED_COUNT: ${{ steps.publish.outputs.published_count }}
+          PUBLISHED_SUMMARY: ${{ steps.publish.outputs.published_summary }}
+        run: |
+          {
+            echo "### Auto-Publish Result"
+            echo "Published count: **${PUBLISHED_COUNT}**"
+            if [ "$PUBLISHED_COUNT" != "0" ]; then
+              echo ""
+              echo "$PUBLISHED_SUMMARY"
+            else
+              echo "No queued slots were due at this run."
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"

@@ -2,7 +2,7 @@
   "siteUrl": "https://aman52h.github.io/digital-world-by-aman",
   "timezone": "Asia/Kolkata",
   "cadence": "Daily · 10:00 AM, 05:00 PM & 09:00 PM IST",
-  "updatedAt": "2026-12-25T13:10:02.820Z",
+  "updatedAt": "2026-12-25T16:29:38.872Z",
   "items": [
     {
       "id": "SCH-01",
@@ -72,9 +72,9 @@
       "dateLabel": "Dec 2026",
       "image": "blog-7.jpg",
       "imageAlt": "Dark editorial graphic for Google AI Overviews showing how Indian brands earn +62% AI citation share",
-      "status": "queued",
-      "publishedAt": null,
-      "url": ""
+      "status": "published",
+      "publishedAt": "2026-12-25T16:29:38.872Z",
+      "url": "https://aman52h.github.io/digital-world-by-aman/blog/google-ai-overviews-playbook-india.html"
     },
     {
       "id": "SCH-05",

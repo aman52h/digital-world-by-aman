@@ -193,8 +193,17 @@ function main() {
 
   let indexHtml = fs.readFileSync(INDEX_PATH, 'utf8');
   const published = [];
+  const usedImages = new Set(
+    items.filter((i) => i.status === 'published' && i.image).map((i) => i.image)
+  );
 
   for (const item of due) {
+    if (item.image && usedImages.has(item.image)) {
+      throw new Error(
+        `Duplicate image blocked for ${item.id}: "${item.image}" is already used by another blog. Every blog must have a unique image.`
+      );
+    }
+
     const stagedHtml = path.join(STAGED_POSTS_DIR, `${item.slug}.html`);
     const liveHtml = path.join(LIVE_BLOG_DIR, `${item.slug}.html`);
     const htmlResult = moveOrCopyFile(stagedHtml, liveHtml, opts.dryRun);
@@ -204,6 +213,7 @@ function main() {
       const stagedImg = path.join(STAGED_ASSETS_DIR, item.image);
       const liveImg = path.join(LIVE_ASSETS_DIR, item.image);
       assetResult = moveOrCopyFile(stagedImg, liveImg, opts.dryRun);
+      usedImages.add(item.image);
     }
 
     const { html: nextIndexHtml, inserted } = insertCardIntoIndex(indexHtml, item);

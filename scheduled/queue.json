@@ -2,7 +2,7 @@
   "siteUrl": "https://aman52h.github.io/digital-world-by-aman",
   "timezone": "Asia/Kolkata",
   "cadence": "Daily · 10:00 AM, 05:00 PM & 09:00 PM IST",
-  "updatedAt": "2026-12-25T16:29:38.872Z",
+  "updatedAt": "2026-12-26T11:13:21.525Z",
   "items": [
     {
       "id": "SCH-01",
@@ -90,9 +90,9 @@
       "dateLabel": "Dec 2026",
       "image": "blog-8.jpg",
       "imageAlt": "Agentic AI and UPI autonomous checkout editorial visual showing a glowing AI neural orb connecting product cards to an instant payment ring",
-      "status": "queued",
-      "publishedAt": null,
-      "url": ""
+      "status": "published",
+      "publishedAt": "2026-12-26T11:13:21.525Z",
+      "url": "https://aman52h.github.io/digital-world-by-aman/blog/agentic-ai-upi-checkouts-india.html"
     }
   ]
 }
